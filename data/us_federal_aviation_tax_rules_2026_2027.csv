@@ -1,0 +1,5 @@
+itinerary_category,irc_statute,federal_excise_tax_pct,per_passenger_fee_usd,example_corridors
+US Domestic & 225-Mile Canada/Mexico Border Zone,IRC 4261 & 4262(c)(2),7.5%,5.30,"KVNY-KLAS, KTEB-KOPF, KTEB-CYYZ (Toronto), KSEA-CYVR (Vancouver)"
+US International (Outside 225-Mile Border Zone),IRC 4261(c) & 4262,0.0%,23.40,"KOPF-MYNN (Nassau Bahamas), KVNY-MMSD (Cabo San Lucas), KTEB-EGGW (London)"
+US Mainland to/from Alaska or Hawaii,IRC 4261(c) & 4262(b),7.5% prorated on US territorial airspace miles only,11.70,"KVNY-PHOG (Maui), KOAK-PHNL (Honolulu), KSEA-PANC (Anchorage)"
+Foreign-to-Foreign Outside US,Non-US,0.0%,0.00,EGGW-LFPB (London to Paris)

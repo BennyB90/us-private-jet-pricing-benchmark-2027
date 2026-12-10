@@ -1,0 +1,9 @@
+route_slug,from_icao,from_city,to_icao,to_city,distance_nm,typical_block_minutes,starting_all_in_est_usd,midsize_est_range,heavy_est_range,tax_bucket,canonical_route_guide_url
+KVNY-KLAS,KVNY,Los Angeles,KLAS,Las Vegas,199,53,5400,"$14,200 to $16,600","$26,400 to $31,000",Domestic (7.5% FET + $5.30/pax),https://charterpricing.com/routes/KVNY-KLAS
+KTEB-KOPF,KTEB,New York / Teterboro,KOPF,Miami,949,161,13100,"$18,600 to $21,800","$33,200 to $39,000",Domestic (7.5% FET + $5.30/pax),https://charterpricing.com/routes/KTEB-KOPF
+KTEB-KASE,KTEB,New York / Teterboro,KASE,Aspen,1502,241,20000,"$27,200 to $31,900","$48,500 to $56,900",Domestic (7.5% FET + $5.30/pax),https://charterpricing.com/routes/KTEB-KASE
+KTEB-KVNY,KTEB,New York / Teterboro,KVNY,Los Angeles,2129,331,29500,"$36,900 to $43,300","$65,800 to $77,100",Domestic (7.5% FET + $5.30/pax),https://charterpricing.com/routes/KTEB-KVNY
+KVNY-PHOG,KVNY,Los Angeles,PHOG,Kahului / Maui,2157,335,28100,"$35,100 to $41,100","$62,600 to $73,300",Hawaii ($11.70/pax + prorated US FET),https://charterpricing.com/routes/KVNY-PHOG
+KOPF-MYNN,KOPF,Miami,MYNN,Nassau,161,47,5500,"$13,700 to $16,100","$25,100 to $29,400",International (0% US FET + $23.40/pax),https://charterpricing.com/routes/KOPF-MYNN
+KVNY-MMSL,KVNY,Los Angeles,MMSL,Cabo San Lucas,812,141,11300,"$15,800 to $18,500","$27,900 to $32,700",International (0% US FET + $23.40/pax),https://charterpricing.com/routes/KVNY-MMSL
+KTEB-EGLF,KTEB,New York / Teterboro,EGLF,London,2986,500,38100,"$51,800 to $60,700","$83,800 to $98,200",International (0% US FET + $23.40/pax),https://charterpricing.com/routes/KTEB-EGLF

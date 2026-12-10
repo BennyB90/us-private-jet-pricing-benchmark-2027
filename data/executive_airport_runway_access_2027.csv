@@ -1,0 +1,9 @@
+metric,airport_count,compatible_cabin_classes
+total_indexed_airports,8288,All indexed paved executive and commercial airports
+us_airports,2302,United States executive and commercial airports
+international_airports,5986,International airports
+customs_capable_airports,1588,Airports with customs entry capability
+runway_under_3500_ft,601,Turboprops and short-field Very Light Jets
+runway_3500_to_4999_ft,2105,"Turboprops, Light Jets, and select Midsize Jets"
+runway_5000_to_6999_ft,2450,"Light, Midsize, Super Midsize, and select Heavy Jets"
+runway_7000_plus_ft,3132,All cabin classes including full-payload Heavy and Ultra Long Range Jets

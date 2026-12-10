@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite this dataset in journalism, research, or financial analysis, please attribute CharterPricing with the canonical report URL below."
+title: "2027 US Private Jet Charter Pricing, Airport Runway Access & Federal Aviation Tax Benchmark Dataset"
+authors:
+  - name: "CharterPricing Research & Flight Desk"
+    website: "https://charterpricing.com"
+date-released: 2026-12-10
+version: "2027.1"
+license: "CC-BY-4.0"
+url: "https://charterpricing.com/reports/2027-private-jet-pricing-report"
+repository-code: "https://github.com/BennyB90/us-private-jet-pricing-benchmark-2027"
+keywords:
+  - private-aviation
+  - private-jet-charter
+  - empty-leg-flights
+  - faa-part-135
+  - airport-runways
+  - federal-excise-tax

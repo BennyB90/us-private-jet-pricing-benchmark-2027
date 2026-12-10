@@ -1,0 +1,8 @@
+category_id,cabin_class,hourly_low_usd,hourly_mid_usd,hourly_high_usd,min_billable_hours,pax_range,max_range_nm,min_runway_ft,public_us_faa_part135_tails,faa_share_pct,sample_models
+turboprop,Turboprop,2400,2800,3400,1.5,8 to 9,1806,2485,782,16.6,Pilatus PC-12 NGX; Beechcraft King Air 350i
+very_light,Very Light Jet,3100,3550,4200,1.5,4 to 6,1550,3190,348,7.4,Embraer Phenom 100EV; Cessna Citation M2 Gen2
+light,Light Jet,3900,4450,5250,2,7 to 8,2165,3209,860,18.2,Embraer Phenom 300E; Cessna Citation CJ4 Gen2
+midsize,Midsize Jet,4750,5350,6250,2,Up to 8,2540,3560,574,12.2,Hawker 800XP; Cessna Citation XLS+
+super_midsize,Super Midsize Jet,6250,7150,8450,2,9 to 10,4018,4436,1136,24.1,Bombardier Challenger 350; Embraer Praetor 600
+heavy,Heavy Jet,8800,10100,11950,2,12 to 14,4350,5600,541,11.5,Bombardier Challenger 650; Gulfstream G450
+ultra_long_range,Ultra Long Range,12800,14750,17600,2,Up to 16,7700,5760,479,10.1,Gulfstream G650ER; Bombardier Global 7500

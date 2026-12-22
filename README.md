@@ -11,7 +11,7 @@ Open CSV benchmark dataset covering **8,288 paved executive and commercial airpo
 1. [`data/cabin_class_hourly_rates_2027.csv`](data/cabin_class_hourly_rates_2027.csv) - 2026/2027 non-binding market hourly charter planning ranges, daily Part 135 billable hour minimums (1.5h Turboprop/VLJ; 2.0h Light through Ultra Long Range Jets), passenger capacity, nonstop range, minimum paved runway length, and public US FAA Part 135 tail counts.
 2. [`data/executive_airport_runway_access_2027.csv`](data/executive_airport_runway_access_2027.csv) - Breakdown of 8,288 indexed global airports (2,302 US, 5,986 International) across four operational paved-runway thresholds (`<3,500 ft`, `3,500-4,999 ft`, `5,000-6,999 ft`, `7,000+ ft`).
 3. [`data/flagship_route_benchmarks_2027.csv`](data/flagship_route_benchmarks_2027.csv) - All-in one-way charter planning estimates and statutory IRS tax classifications across 8 flagship North American, Caribbean, Hawaiian, and transatlantic corridors.
-4. [`data/us_federal_aviation_tax_rules_2026_2027.csv`](data/us_federal_aviation_tax_rules_2026_2027.csv) - Statutory IRS Form 720 tax matrix covering 7.5% domestic FET, $5.30/pax domestic segment fees, the 225-mile Canada/Mexico border zone, 0% FET international exemptions ($23.40/pax head tax), and mainland-to-Hawaii/Alaska airspace prorating ($11.70/pax).
+4. [`data/us_federal_aviation_tax_rules_2026_2027.csv`](data/us_federal_aviation_tax_rules_2026_2027.csv) - Statutory IRS Form 720 tax matrix comparing 2026 (`Rev. Proc. 2025-32`) and official 2027 (`Rev. Proc. 2026-35, sec. 3.48`) per-passenger rates: 7.5% domestic FET, $5.50/pax domestic segment fees ($5.30 in 2026), the 225-mile Canada/Mexico border zone, 0% FET international exemptions ($24.10/pax head tax; $23.40 in 2026), and mainland-to-Hawaii/Alaska airspace prorating ($12.10/pax; $11.70 in 2026).
 
 ## Snapshot Summary Tables
 
@@ -31,14 +31,14 @@ Open CSV benchmark dataset covering **8,288 paved executive and commercial airpo
 
 | Corridor | Great-Circle Distance | Starting All-In Est. | Midsize Cabin Est. | IRS Tax Treatment |
 | --- | --- | --- | --- | --- |
-| [Los Angeles (KVNY) to Las Vegas (KLAS)](https://charterpricing.com/routes/KVNY-KLAS) | 199 nm | $5,400 | $14,200 to $16,600 | Domestic (7.5% FET + $5.30/pax) |
-| [New York / Teterboro (KTEB) to Miami (KOPF)](https://charterpricing.com/routes/KTEB-KOPF) | 949 nm | $13,100 | $18,600 to $21,800 | Domestic (7.5% FET + $5.30/pax) |
-| [New York / Teterboro (KTEB) to Aspen (KASE)](https://charterpricing.com/routes/KTEB-KASE) | 1,502 nm | $20,000 | $27,200 to $31,900 | Domestic (7.5% FET + $5.30/pax) |
-| [New York / Teterboro (KTEB) to Los Angeles (KVNY)](https://charterpricing.com/routes/KTEB-KVNY) | 2,129 nm | $29,500 | $36,900 to $43,300 | Domestic (7.5% FET + $5.30/pax) |
-| [Los Angeles (KVNY) to Kahului / Maui (PHOG)](https://charterpricing.com/routes/KVNY-PHOG) | 2,157 nm | $28,100 | $35,100 to $41,100 | Hawaii ($11.70/pax + prorated US FET) |
-| [Miami (KOPF) to Nassau (MYNN)](https://charterpricing.com/routes/KOPF-MYNN) | 161 nm | $5,500 | $13,700 to $16,100 | International (0% US FET + $23.40/pax) |
-| [Los Angeles (KVNY) to Cabo San Lucas (MMSL)](https://charterpricing.com/routes/KVNY-MMSL) | 812 nm | $11,300 | $15,800 to $18,500 | International (0% US FET + $23.40/pax) |
-| [New York / Teterboro (KTEB) to London (EGLF)](https://charterpricing.com/routes/KTEB-EGLF) | 2,986 nm | $38,100 | $51,800 to $60,700 | International (0% US FET + $23.40/pax) |
+| [Los Angeles (KVNY) to Las Vegas (KLAS)](https://charterpricing.com/routes/KVNY-KLAS) | 199 nm | $5,400 | $14,200 to $16,600 | Domestic (7.5% FET + $5.50/pax) |
+| [New York / Teterboro (KTEB) to Miami (KOPF)](https://charterpricing.com/routes/KTEB-KOPF) | 949 nm | $13,100 | $18,600 to $21,800 | Domestic (7.5% FET + $5.50/pax) |
+| [New York / Teterboro (KTEB) to Aspen (KASE)](https://charterpricing.com/routes/KTEB-KASE) | 1,502 nm | $20,000 | $27,200 to $31,900 | Domestic (7.5% FET + $5.50/pax) |
+| [New York / Teterboro (KTEB) to Los Angeles (KVNY)](https://charterpricing.com/routes/KTEB-KVNY) | 2,129 nm | $29,500 | $36,900 to $43,300 | Domestic (7.5% FET + $5.50/pax) |
+| [Los Angeles (KVNY) to Kahului / Maui (PHOG)](https://charterpricing.com/routes/KVNY-PHOG) | 2,157 nm | $28,100 | $35,100 to $41,100 | Hawaii ($12.10/pax + prorated US FET) |
+| [Miami (KOPF) to Nassau (MYNN)](https://charterpricing.com/routes/KOPF-MYNN) | 161 nm | $5,500 | $13,700 to $16,100 | International (0% US FET + $24.10/pax) |
+| [Los Angeles (KVNY) to Cabo San Lucas (MMSL)](https://charterpricing.com/routes/KVNY-MMSL) | 812 nm | $11,300 | $15,800 to $18,500 | International (0% US FET + $24.10/pax) |
+| [New York / Teterboro (KTEB) to London (EGLF)](https://charterpricing.com/routes/KTEB-EGLF) | 2,986 nm | $38,100 | $51,800 to $60,700 | International (0% US FET + $24.10/pax) |
 
 ### 3. Quality-Screened Empty-Leg Repositioning Snapshot
 
